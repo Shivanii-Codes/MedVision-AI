@@ -168,13 +168,7 @@ intended for educational and research purposes, it demonstrates the potential of
 - 📱 Responsive design
    <div align="center">
 </p>
-</p>
-<p align="center">
-</div>
-</p>
-<p align="center">
-<img width="1253" height="845" alt="Screenshot 2026-05-22 192255" src="https://github.com/user-attachments/assets/e03bf883-242d-4d3a-813b-3ad750e94094" />
-</p>
+
 📊 Dashboard
 
 - Interactive dashboard
@@ -214,6 +208,46 @@ intended for educational and research purposes, it demonstrates the potential of
 <p align="center">
 </div>
 
+</p>
+<p align="center">
+</div>
+</p>
+<p align="center">
+<h3 align="center">
+AI Analysis of the Uploaded Scans 
+</h3>
+ 
+<img width="1253" height="845" alt="Screenshot 2026-05-22 192255" src="https://github.com/user-attachments/assets/e03bf883-242d-4d3a-813b-3ad750e94094" />
+</p>
+
+🔄 Application Workflow
+
+User
+
+↓
+
+Upload Medical Image
+
+↓
+
+Image Validation
+
+↓
+
+AI Processing Workflow
+
+↓
+
+Analysis
+
+↓
+
+Prediction Display
+
+↓
+
+Results Dashboard
+
  🔮 Future Improvements
 - AI model integration
 - DICOM image support
@@ -229,14 +263,6 @@ intended for educational and research purposes, it demonstrates the potential of
 </p>
 <p align="center">
 </div>
-
-
-
-
-
-
-
-
 
 
 
