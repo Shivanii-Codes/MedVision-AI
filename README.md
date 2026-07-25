@@ -252,11 +252,13 @@ Prediction Display
 ↓
 
 Results Dashboard
-<p align="center">
+
 
 </p>
  🔮 Future Improvements
+
 - AI model integration
+ 
 - DICOM image support
 - Explainable AI (Heatmaps)
 - PDF report export
@@ -269,6 +271,9 @@ Results Dashboard
 
 </p>
 <p align="center">
+ 
+https://github.com/user-attachments/assets/494aeb37-cbda-4919-9115-715ac5cfed19
+</p>
 </div>
 
 
