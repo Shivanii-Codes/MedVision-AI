@@ -16,6 +16,11 @@
 
 <h3 align="center">
 AI-Powered Medical Image Analysis Platform for Intelligent Disease Detection
+ <h4 align="centre">
+  Early disease detection
+  Image Processing
+  Secure Reports
+ </h4>
 </h3>
 
 </div>
