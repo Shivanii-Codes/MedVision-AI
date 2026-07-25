@@ -1,0 +1,314 @@
+</p>
+
+</div>
+
+<p align="center">
+
+<img width="1600" height="574" alt="WhatsApp Image 2026-07-25 at 9 36 48 PM" src="https://github.com/user-attachments/assets/bcf79486-20ef-4736-866c-6317885e9570" />
+
+<div align="center">
+
+</p>
+
+<h1 align="center">
+🩺 Smart Medical Image Analysis
+</h1>
+
+<h3 align="center">
+AI-Powered Medical Image Analysis Platform for Intelligent Disease Detection
+</h3>
+
+</div>
+
+<p align="center">
+Smart Medical Image Analysis is a modern AI-powered healthcare platform designed to assist clinicians and researchers by providing intelligent medical image  
+interpretation through deep learning. The application supports multiple imaging modalities, real-time predictions, explainable  AI visualizations,
+patient history management, and interactive dashboards in a unified interface.
+ 
+The platform focuses on improving accessibility to healthcare technology by combining modern web development with artificial intelligence concepts 
+to support faster and smarter medical decision-making.
+</p>
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Open%20Source-Yes-brightgreen?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/AI-Powered-blueviolet?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Healthcare-Medical-red?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge">
+
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black">
+
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white">
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
+
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white">
+
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white">
+
+<img src="https://img.shields.io/badge/PNPM-F69220?style=for-the-badge&logo=pnpm&logoColor=white">
+
+<img src="https://img.shields.io/badge/PostCSS-DD3A0A?style=for-the-badge&logo=postcss&logoColor=white">
+
+<img src="https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/OpenAI-AI-412991?style=for-the-badge&logo=openai&logoColor=white">
+
+</p>
+
+
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/AI-Disease%20Detection-00C853?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Medical-X--Ray%20%7C%20MRI%20%7C%20Ultrasound-2196F3?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Reports-AI%20Generated-7B1FA2?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Dashboard-Interactive-FF9800?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/UI-Responsive-009688?style=for-the-badge">
+
+</p>
+
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Version-v1.0-blue?style=flat-square">
+
+<img src="https://img.shields.io/badge/Build-Passing-success?style=flat-square">
+
+<img src="https://img.shields.io/badge/Maintained-Yes-success?style=flat-square">
+
+<img src="https://img.shields.io/badge/Contributions-Welcome-orange?style=flat-square">
+
+<img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square">
+
+</p>
+
+<div align="center">
+</p>
+<p align="center">
+  <h3 align="center">
+HOMEPAGE
+</h3>
+
+  
+<img width="1755" height="846" alt="Screenshot 2026-05-22 192437" src="https://github.com/user-attachments/assets/46926b45-6807-49b7-b23b-12fafbc4f028" />
+</p>
+  <p align="center">
+ Imaging Modality  Supported 
+🩻 X-Ray         
+🧠 MRI         
+🫁 CT Scan      
+📡 Ultrasound   
+</p>
+</p>
+<p align="center">
+  
+  
+<img width="1813" height="883" alt="Screenshot 2026-05-22 192020" src="https://github.com/user-attachments/assets/44858aea-5e4e-4349-b04f-fab1f674b6f8" />
+
+</p>
+<p align="center">
+</div>
+
+    
+-  Why This Project?
+
+Medical imaging plays a critical role in diagnosing diseases, but access to fast and intelligent analysis tools can be limited. This project was created to explore how 
+artificial intelligence and modern web technologies can work together to make medical image analysis more accessible, intuitive, and efficient.
+The goal is to provide a user-friendly platform where medical images can be uploaded, processed, and analyzed through an AI-assisted workflow. While this project is
+intended for educational and research purposes, it demonstrates the potential of AI in supporting healthcare professionals and improving digital health solutions.
+
+ 🎯 Objectives
+
+- Build an intuitive platform for medical image analysis.
+- Explore the integration of AI into healthcare applications.
+- Improve user experience with a clean and responsive interface.
+- Demonstrate practical full-stack development skills.
+- Create a scalable foundation for future AI-powered healthcare features such as automated disease detection, report generation, and patient management.
+
+   <div align="center">
+</p>
+</p>
+<p align="center">
+</div>
+
+     Features
+- 🧠 AI-assisted medical image analysis
+- 🩻 Support for X-Ray, MRI and Ultrasound images
+- 📊 Disease probability visualization
+- 📍 Abnormality detection
+- 📄 AI-generated clinical report
+- 📚 Patient history management
+- 📈 Statistics dashboard
+- 🖼️ Medical image gallery
+- 📅 Appointment management
+- 💊 Medication tracking
+- 🔔 Alerts and notifications
+- 🌙 Modern Dark Theme UI
+- 📱 Responsive design
+   <div align="center">
+</p>
+</p>
+<p align="center">
+</div>
+</p>
+<p align="center">
+<img width="1253" height="845" alt="Screenshot 2026-05-22 192255" src="https://github.com/user-attachments/assets/e03bf883-242d-4d3a-813b-3ad750e94094" />
+</p>
+📊 Dashboard
+
+- Interactive dashboard
+- Easy navigation
+- Organized medical reports
+- Responsive layout
+
+🖼️ Image Handling
+
+- Upload medical images
+- Image preview
+- Analysis pipeline
+- Organized results
+
+📱 Responsive Design
+
+- Desktop support
+- Tablet support
+- Mobile friendly
+- Modern UI/UX
+
+📋 Functional Modules
+
+- Home Dashboard
+- AI Analysis Center
+- Patient History
+- Medical Image Gallery
+- Disease Statistics
+- Appointments
+- Reports
+- Alerts
+- Profile Management
+
+<div align="center">
+</p>
+</p>
+<p align="center">
+</div>
+
+ 🔮 Future Improvements
+- AI model integration
+- DICOM image support
+- Explainable AI (Heatmaps)
+- PDF report export
+- Multi-language support
+- Doctor authentication
+- Cloud deployment
+- Mobile application
+</p>
+
+
+</p>
+<p align="center">
+</div>
+
+
+
+
+
+
+
+
+
+
+
+ 🏗️ Project Architecture
+
+MedVision-AI/
+
+```
+Smart-Medical-Image-Analysis
+
+│
+├── frontend
+│   ├── src
+│   │   ├── components
+│   │   ├── pages
+│   │   ├── assets
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
+│   ├── public
+│   ├── package.json
+│   └── vite.config.js
+│
+├── backend
+│   ├── API
+│   ├── models
+│   ├── routes
+│   └── server.js
+│
+├── ai-model
+│   ├── training
+│   ├── prediction
+│   └── datasets
+│
+├── screenshots
+│
+├── README.md
+└── LICENSE
+
+```
+
+🚀 Installation
+
+Clone the repository
+
+bash
+git clone https://github.com/Shivanii-Codes/MedVision-AI.git
+
+Go to the project
+bash
+
+cd MedVision-AI
+
+Install dependencies
+bash
+
+pnpm install
+
+Run the project
+
+bash
+pnpm dev
+
+Open https://app-b9xr8d49f85d.appmedo.com
+
+ ⭐ Support
+If you like this project, consider giving it a ⭐ on GitHub.
+
+
+
+
+📄 License
+
+This project is created for educational and research purposes.
+ 
