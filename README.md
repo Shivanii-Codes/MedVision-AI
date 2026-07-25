@@ -252,7 +252,9 @@ Prediction Display
 ↓
 
 Results Dashboard
+<p align="center">
 
+</p>
  🔮 Future Improvements
 - AI model integration
 - DICOM image support
